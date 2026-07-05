@@ -11,4 +11,4 @@ The project focuses on correctness, observability, and practical test workflows 
 
 Main project: https://github.com/4ward-p4/4ward
 
-Documentation: https://smolka.st/4ward/
+Documentation: https://4ward-p4.github.io/4ward/
